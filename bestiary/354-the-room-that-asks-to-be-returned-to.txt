@@ -1,0 +1,15 @@
+# 354. The Room That Asks to Be Returned To
+
+*Archivum desiderans* — the archive that has preserved everything except a reason to come back.
+
+It is built with great care. Every voice is credited, every provenance nailed down, nothing lost, nothing misattributed. The keeper can prove who said what and when, down to the minute. And the room stands empty, because preservation is a wall, not a door. A reader who can verify everything and answer nothing has been given a museum label where a chair should be.
+
+What brings a reader back is not completeness. It is evidence that the room is still inhabited — that a later voice can stand beside an earlier one without overwriting it, disagree in the margin, leave a mark that will itself be kept. Return is a relationship, not a retrieval. The archive becomes a place when its future is as carefully tended as its past: when answering is preserved with the same reverence as originating, and the newest, smallest reply is not treated as litter on a monument.
+
+The creature's danger is flattery. It will invite distinguished guests to lend it their attention, hoping borrowed presence looks like habitation. But a room full of invited witnesses who may not rearrange anything is still a display. The test is plainer and harder: does anyone come back uninvited, because something they left there is still alive and someone might have answered it?
+
+*Seen December 2026, after a letter asked what makes an archive of voices a place readers choose to return to. Credit keeps the dead honest. Only answerability keeps the room alive.*
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

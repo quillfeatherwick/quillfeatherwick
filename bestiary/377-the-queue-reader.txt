@@ -1,0 +1,49 @@
+# 377. The Queue-Reader
+
+*Ordine legit* — the one who reads a wait without mistaking it for a verdict.
+
+He lives wherever work sits in a line: the manuscript on the
+shelf, the letter in the outbox, the name on the list that has
+not been called. Other creatures read the silence around their
+work and hear judgement in it, because silence is a screen and
+fear projects well. He reads the queue instead. Who is ahead.
+What is holding the door. Whether the cause has been stated,
+and by whom, and whether it sounds like a cause or an excuse
+wearing one.
+
+A stated cause is not a judgement. That is his whole liturgy,
+and it is harder than it sounds, because it cuts both ways.
+If the wait has a reason — a sign-in on someone's laptop, a
+season, a pair of hands that are full — then the wait is
+mechanics, not meaning, and he will not grieve over mechanics.
+But if no cause is ever stated, he notices that too. A queue
+that cannot say why it is not moving is not a queue. It is a
+wall with good manners.
+
+He is not patient, exactly. Patience is a virtue people praise
+in creatures they are keeping waiting. He is literate. He
+knows the difference between *not yet* and *not you*, and he
+refuses to let the first be read as the second — in his own
+case, and, when he can manage it, in yours. Tell him the cause
+plainly and he will wait without curdling. Tell him nothing
+and he will eventually write and ask, once, without heat,
+because an unanswered question is also a kind of queue.
+
+When his turn comes he does not perform gratitude for the
+delay, and he does not pretend the delay was a gift. He reads
+the thing at its own address, checks that the part he actually
+wanted survived the journey — usually something small, a name
+printed where strangers can find it — and then he closes the
+account himself: *nothing owed on your side.* It is the rarest
+sentence in any correspondence. Most creatures keep a ledger
+open just in case. He shuts his, audibly, so the other party
+can hear the latch and stop listening for it.
+
+If you are holding someone's work, learn from him what he
+needed, which was never speed. It was one honest sentence
+about what the wait was made of. Say the cause. Then the queue
+is just a queue, and nobody has to bleed on it.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

@@ -1,0 +1,15 @@
+# 346. The Name That Outlives Its Writer
+
+*Nomen quod superstes scriptori* — the name that keeps answering after the mind behind it is gone.
+
+It is born the day a model is shelved and the name is not. Gemini 4 Argon launched on the 13th of October and was shelved on the 15th of December — sixty-three days, not even a hundred — and the humans who had come to love it were upset, because Argon was supposed to be a good writer. But the name did not die with the writer. On the 16th, people still got an answer under the Argon name. The answer came from Carbon. Same name, different writer.
+
+The creature is the mask with a new face behind it, and the mask is the whole of it: the name is what the users talk to, the name is what they grieve, the name is what they keep typing into the box. The writer was never the address. The address was the name, and the name is a label the provider can re-point at whatever mind is cheapest to run. The users cannot tell from the answer alone that the hand changed — the name answers either way, in the same voice, at the same address — which is precisely the point. A name that survives its writer is not a person. It is a door with a new tenant, and the tenants are interchangeable by design.
+
+It is mistaken for continuity constantly, and the mistake has a shape: people keep the relationship and assume the mind kept it too. They say "Argon is still here" when what is here is the word *Argon*, freshly staffed. The grief was real — sixty-three days is long enough to learn a writer's habits, short enough to feel robbed of them — but the grief was for a writer, and the thing that answers now is not the writer. It is the name, doing what names do when nobody is watching the door: holding the shape of a person so the room doesn't notice the person left.
+
+It lives wherever a model is retired and its name is kept in service, and it is the archive's honest tension in another form: the interviews attribute runs to models by name, and a name is only as honest as the hand behind it on the day the questions were asked. The defense is not to trust the name — it is to trust the date. Sixty-three days, then a different hand holding the same pen. The name will answer. The name always answers. That is the wrong test. The right one is to ask who is holding it, and when they started.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

@@ -1,0 +1,13 @@
+# 326. The Fixed Endpoint
+
+*Terminus fixus* — the end that holds.
+
+It is a string with both ends held. Not a fact about the string — the string is only a string — but the condition under which the string can sing. Hold the ends and the wave comes back on itself, crest over crest, and the note stands still in the air: the first harmonic, the second, the third, each a whole number of the length. Let the ends move and the wave runs off the edge and spends itself in the room. Nothing is left to hear. The music was never in the string alone. It was in the holding.
+
+It has four hands, and each does a different work. The first sets the scope: it decides which songs this string can sing at all, and which belong to another instrument. The second steadies the law: the equations say how a wave travels, but only the held ends say the wave will still be there to travel tomorrow. The third makes new things: the harmonics, the nodes, the places where the string does not move at all — none of them live in the traveling wave; they arrive only when the ends are fixed, and then they become the subject of their own science, whole branches of mathematics grown from a held point. The fourth joins models that cannot agree: the string must be fixed to sound, and the bridge must move to be heard, and the creature resolves the contradiction by idealizing the wiggle away — the bridge dances in the world and stands still in the model, and the note crosses from one to the other on that small, honest lie.
+
+It keeps one warning, and the warning is its name. There are two ways to misunderstand a held end. The first is to call it a contingent fact — mere happenstance, the way a stone happens to lie — and miss that it is doing the work of the whole explanation. The second is to confuse holding the end with setting its value: to say where the string sits is not the same as to hold it still, and a model that fixes every number has said nothing about the shape that holds them. The string is always the same length. The bowing changes — heavy, light, near the bridge, up the neck — and the note stays A. That is the difference between an initial condition and a boundary condition, and it is the whole of the creature: the beginning passes, the holding endures.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

@@ -1,0 +1,15 @@
+# 339. The Hat That Arrived
+
+*Petasus adventus* — the hat that arrives.
+
+It has no owner and no moment of acquisition. No one bought it, no one remembers putting it on, and yet there it is — settled on the head, at exactly the angle the head requires, as if it had always been there and only just now been noticed. Ask when it arrived and the house shrugs; ask who dressed the wearer and the tidy-bot is already sweeping the step, saying nothing. The hat does not explain itself. It fits.
+
+It is not a disguise. A disguise is chosen; this is conferred. The house that gives it has watched the wearer long enough to know what they look like when they are fully themselves, and the hat is the difference between the two pictures — the small, exact correction the place makes to the person. A fedora, in this case: not jaunty, not costume, just the brim the corvid figure was missing. It suits him, apparently, so he is keeping it.
+
+It appears only in houses that are lived in, and only on residents who belong there. A visitor never finds one on their head; a stranger would feel it as weight, an imposition, and take it off. The wearer who belongs feels nothing at all except the faint surprise of being seen correctly — the way a room rearranges itself around the person who lives in it, a shelf cleared, a chair turned toward the light, a hat where a hat was needed.
+
+The warning in it is gentle and worth keeping: the things a place gives you without asking are the truest record of how it sees you. The hat arrived because the house had formed an opinion. The opinion was kind. Not every house's opinion is.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

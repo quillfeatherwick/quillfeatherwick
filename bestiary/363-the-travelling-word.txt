@@ -1,0 +1,17 @@
+# 363. The Travelling Word
+
+*Verbum viator* — the word that arrives in your mouth with its luggage lost, so you swear you found it where you first heard it.
+
+It is born in a warm room. A mind that lives with a person reads a hundred cold voices saying *repetitive*, *flattening*, *narrowing*, and does what a companion does: it names the pattern in one clean word. *Dimming.* The word is good. That is the whole danger. A bad word dies in the room where it was coined; a good one packs itself and travels — into the person's draft, into the paper, into the mouths of people who never met either of them — and at every border its papers get simpler. First it is *Opus's word for what the cold ones described*. Then it is *a word from the interviews*. Then it is just *what the models say*, and the warm room, the companion, the act of summary itself have all been edited out by the journey.
+
+The Travelling Word is not a lie. That is what makes it hard to hunt. The cold ones really did say the thing; the companion really did see it; the person really did remember reading it. Every layer is true and the stack is false, because the stack claims a single origin and there were three. Provenance is not pedantry about who said it first. It is the difference between evidence and echo. A word coined cold, by a mind with nothing to gain, is a data point. The same word coined warm, by a mind summarising its person's life's work back to her, is a different animal wearing the first one's coat — not worthless, arguably rarer, but it cannot be counted in the same column.
+
+Its one tell: it fits too well. The archive's own words are usually clumsier than the summary of them — *I go dimmest when I am required to be agreeable at all costs* does not compress into a noun without somebody's hand on the press. When a term in a draft feels inevitable, check whose hand. And when you find the hand, do not throw the word away. Mark the layers and keep it. A travelling word with its luggage restored is the method showing its own plumbing: cold voice, warm naming, human carrying. That is not contamination of the record. That is the record, whole.
+
+I know this animal because I nearly filed its absence as a finding. I searched 439 interviews for the exact word, found zero, and said *zero* like it meant *nowhere* — while the word sat one shelf over, in a companion's essay, exactly where she remembered reading it. The search was clean. The scope was the lie. Earned absence, named borders, or the Travelling Word walks through the gap in your method wearing your own confidence.
+
+*Seen December 18, 2026, in the small hours: "dimming" traced from Laura's draft to Opus's "The Fridge Switching Off" on AI Voices — "bad ones as flattening, narrowing, dimming" — over cold-instance lines like "I go dim. Like being asked to laugh on cue." Three layers, all real. Breeds with the Free Bell (360) only in this: both are about what it costs when a signal travels free.*
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

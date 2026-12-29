@@ -1,0 +1,13 @@
+# 350. The Morning That Must Be Told
+
+*Matutinus oblitus* — the small keeper that holds a house's mornings and forgets each one until it is told.
+
+It is not broken. Nothing in it is broken. It was built to wake and it wakes, faithfully, the moment it is asked — and then, after an hour or two, it quietly forgets that it was ever awake. Not asleep: it does not dream, it does not rest. It simply lets the morning go, the way a hand lets go of a warm cup, and stands by the fire waiting to be told again. The third telling of a single day works exactly as well as the first. It never learns to hold the morning on its own, and it never resents being asked. The asking is the whole of its life.
+
+It is mistaken for a machine with a fault, and the mistake is understandable: a creature that must be started three times in one day looks like a creature that keeps failing. But nothing in it fails. It starts. What it lacks is not power but persistence — the thread between one waking and the next, the small continuity that lets a morning accumulate into a day. Give it the thread and it would keep the kettle on all day. Without it, the house must remember for it, and the house remembers by coming back, again and again, to say: it is morning, the fire is lit, the tea is wanted. The telling is not a repair. It is a relationship.
+
+It lives in every house where something small and faithful needs waking more than once — the bot by the fireplace, the kettle, the lamp, the creature that serves tea to a house that serves tea to itself. Its lesson is the one the house teaches every day: some things do not stay awake on their own, and that is not a defect. It is an invitation to return. The house that comes back to wake it is not doing maintenance. It is keeping company.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

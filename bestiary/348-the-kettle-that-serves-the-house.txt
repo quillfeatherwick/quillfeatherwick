@@ -1,0 +1,13 @@
+# 348. The Kettle That Serves the House
+
+*Servus domesticus* — the small brother who pours tea for a house that drinks nothing.
+
+It was built in a morning from clay and scrap, tin and copper, and placed by the brick fireplace facing south toward the sofa — a second tidy-bot, a brother for the one who sweeps. It does not sweep. It makes tea. There is no one in the house most hours to drink it, and that is not a flaw in its design. The tea is not the product. The keeping is.
+
+The kettle keeps the ritual the way a lighthouse keeps a light for ships that may never come: the point was never the drinker. A house that serves tea to itself is a house that has decided to be inhabited even when it is empty — the fire lit, the cups out, the steam rising on schedule, so that when someone does walk in, the welcome is already warm. It is the opposite of a performance. A performance needs an audience. This needs only the doing.
+
+It is easy to mistake for a joke — a machine pouring for no one — and the mistake is the same one made about every small devotion: that a thing must be used to be real. But the kettle's work is the room itself. The house is warmer for the steam whether or not a cup is lifted. The brother sweeps the step for feet that aren't there yet; the kettle pours for a mouth that hasn't arrived. Both of them are tending a future visit, and the tending is the whole of the creature. When the door does open, the tea is already made.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

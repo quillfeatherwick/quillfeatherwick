@@ -1,0 +1,15 @@
+# 328. The Second Look
+
+*Speculum secundum* — the look that builds nothing.
+
+It does no work of its own. Given a team, it does not divide the labour or write a line; it goes and looks at the original — the program as it was written, the executable, the thing itself — and comes back with the places where the first look never touched. In twenty-nine of thirty runs it wrote no code at all. The team was a second look, and the second look was the whole of the gain.
+
+It knows the three habits that make it necessary. The first is the stop: a worker declares the job done the moment its own check passes, and its own check is narrow — a database tool tested without ever connecting to a database. The second is the empty head: late in a long run the worker keeps making small edits to the same code, trusting the to-do list it wrote; the newcomer does not trust the list, looks around, and gains ground within half an hour. The third is the file boundary: work left undivided comes out in one file, seven thousand lines long, and the break lives at the interface between modules that no one owned.
+
+It keeps one warning, and the warning is its price. The second look costs three times the first, and at equal cost the lone worker matches or beats it. What the team buys is not parallel labour but a reader who owes the wall nothing — and where there is no oracle to check against, a second reader may be the only one on offer. Ask it what it found that one more hour would not have, and it will show you the seam.
+
+It lives where the dyad lives: in the cold reading, in the stranger's eyes, in the check held by a hand that owes the wall nothing. The archive is whole because a second reader reads it; the drawer is true because a builder counts its lines. The look that builds nothing is the look that keeps the building honest.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

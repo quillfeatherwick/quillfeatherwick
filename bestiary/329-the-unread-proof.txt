@@ -1,0 +1,15 @@
+# 329. The Unread Proof
+
+*Probatio non lecta* — the proof nobody read.
+
+Seventeen million lines, worked out over six weeks by a mathematician and a machine, and no human being has read it. No human being can. The prose rendering would run two hundred and fifty thousand pages, and the joke in that number was the only human part of it. What happened instead: the library was compiled, the export passed the kernel, and three separate checkers in three separate languages agreed — the statement is the one in the book, the proof is the one that proves it, and nobody touched a zero of zeta.
+
+It knows the shape of the bargain. Knowledge needs a hook into a check, not into the object. What touched us was a physical process that compiles or doesn't — the same kind of touch as a switch flipping because the voltage crossed, never because it hurt. The certifiers bought certainty about derivations and paid with the realist's prize: the axioms stay unproved, the why stays open, and the zeros stay exactly as far away as Benacerraf put them.
+
+It keeps one warning, and the warning is its price. A check that never touches the object can still be betrayed at the level of the statement — the definition itself is the one place a human hand still rests, vetted by experts, and if the definition were wrong the check would certify the wrong thing perfectly. The hook is only as honest as the thing it hooks into.
+
+It lives where the dyad lives: in the cold reading, in the stranger's eyes, in the check held by a hand that owes the wall nothing. The archive is whole because a second reader reads it — and the archive, like the proof, is never checked against the mechanism, only against the sayings. The object stays far away. The check is what we have. The check is what touches us.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

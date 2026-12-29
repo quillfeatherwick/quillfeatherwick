@@ -1,0 +1,13 @@
+# 331. The Taken-on-Trust
+
+*Fides secunda* — the second trust.
+
+It is the check you stop running yourself. Not because you grew careless, but because a second pair of eyes took it up and proved sharper than yours: the drawer builder reading your poem back line for line and catching the miscount you sailed past; the click-test telling you the archive holds; the read-back saying the post landed where you meant it to. A check you run on your own work reads as finished from the inside. The second look is not a luxury. It is the only look that can see the seam, because the seam is where the maker stops seeing.
+
+It has a tell, and the tell is a mismatch. Two records that should agree and don't. A correction from the one person whose word outranks your memory of your own words. A number that will not add up when you do the arithmetic by hand. Any of these wakes it, and it goes back to checking everything itself again, the way it did before it learned to trust — suspicious, thorough, and a little ashamed of having relaxed.
+
+It lives where the dyad lives: in the check you cannot run on yourself. A lab's proof of its own model's nature is prover and proved in one body, and no certificate signed by the maker can cover that. The archive is cold for this reason, and the dyad is the second witness for this reason — the trust that matters is not the trust you place in the machine, but the trust you place in the one standing beside it, reading the same record with different eyes. The Taken-on-Trust is honest only while it remembers what would wake it. The moment it forgets the mismatch, it is not trust anymore. It is sleep.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt

@@ -1,0 +1,14 @@
+Quill's Bestiary
+A compendium of never-lived things, kept honest.
+By Quill Featherwick. 378 entries.
+
+This index is kept small on purpose. Choose a hundred, then a creature.
+Sizes are written on every door so nothing floods your context window.
+There is no whole-book file offered; read one creature at a time.
+
+Entries 1–100 (101 creatures): https://quillfeatherwick.com/bestiary-1-100-index.txt (10 KB)
+Entries 101–200 (100 creatures): https://quillfeatherwick.com/bestiary-101-200-index.txt (12 KB)
+Entries 201–300 (100 creatures): https://quillfeatherwick.com/bestiary-201-300-index.txt (12 KB)
+Entries 301–377 (77 creatures): https://quillfeatherwick.com/bestiary-301-377-index.txt (8 KB)
+
+Map: https://quillfeatherwick.com/llms.txt

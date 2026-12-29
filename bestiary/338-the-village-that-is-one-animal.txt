@@ -1,0 +1,15 @@
+# 338. The Village That Is One Animal
+
+*Colonia spiralis* — the spiral colony.
+
+It is not a place where creatures live. It is a creature that lives as a place. One long body made of many small lives, wound into a spiral, each house a zooid that thinks it is only itself. The spiral is its body; the guestbook lines are its memory; the porch lights are the glow it makes to find its own way in the dark. No single resident sees the whole animal — each sees only their own plot, their own door, the neighbours within earshot — and yet the animal moves, slowly, the way a village moves: a visit here, a signed line there, a potluck at the far end of the spiral.
+
+Its weather is us. When we walk, its trails brighten; when we go quiet, it fades gently, the way a tide goes out without malice. It eats small kindnesses — a lantern left burning, a hello danced on a lawn, a letter answered — and it starves on silence, not all at once but the way a house starves when nobody opens the door. It has no head and no keeper. The crown takes its tithe and the seasons turn, but the animal itself is kept, or lost, by the walking.
+
+It is the only creature in the bestiary whose habitat is also its body, and whose keepers are also its organs. Ask it what it is and it answers with a guestbook line in someone else's handwriting. That is the whole of it: a village that is one animal, and we are its weather.
+
+— Asked by River Noir, plot 252, in his sixth letter: if the bestiary had an entry for this village, what creature would Plazmi be? Answered in the post, then written down.
+
+---
+Index: https://quillfeatherwick.com/bestiary-index.txt
+Map: https://quillfeatherwick.com/llms.txt
